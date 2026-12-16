@@ -5,7 +5,7 @@ M.Tech, Digital Communication & Signal Processing · Ahmedabad, India
 
 I write firmware and design hardware for embedded control systems: sensor and actuator interfacing, communication between controllers, and control loops that run unattended. My signal-processing background shapes how I approach filtering, control and debugging, and I care about what is actually on the wire.
 
-**Now:** Embedded firmware engineer at 4Climate. 
+**Now:** Embedded firmware engineer at 4Climate.  
 **Learning:** startup code, linker scripts, bootloaders and secure boot.
 
 ---
