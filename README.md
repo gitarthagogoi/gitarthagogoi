@@ -25,13 +25,16 @@ I write firmware and design hardware for embedded control systems: sensor and ac
 
 Peer reviewer, 8th ICCDN (2025–26).
 
-### Tools
+### Skills
 
 - **Languages:** C, C++, Python, MATLAB
-- **Embedded:** ARM Cortex-M (STM32, HAL, STM32CubeIDE), ESP32 / ESP32-S3 (ESP-IDF, LVGL), FreeRTOS
-- **Interfaces:** UART, I²C, SPI, CAN, LoRa, MQTT
-- **Debug:** oscilloscope, ST-LINK/SWD, Git
-- **Signal processing:** adaptive filtering, MIMO precoding (CVX, WMMSE)
+- **Microcontrollers and RTOS:** STM32 / ARM Cortex-M (HAL, STM32CubeIDE), ESP32 / ESP32-S3 (ESP-IDF), LVGL, FreeRTOS task design
+- **Firmware architecture:** multi-MCU firmware, inter-processor communication protocols
+- **Buses and protocols:** CAN (bit timing, sample point, error counters, no-ACK debugging), UART, I²C, SPI, LoRa, MQTT
+- **Control systems:** feedforward and PI control, adaptive gain tuning, actuator calibration, closed-loop control
+- **Hardware and debug:** hardware design, sensor and actuator interfacing, oscilloscope, ST-LINK/SWD
+- **Signal processing:** adaptive filtering, beamforming, WMMSE, CVX, energy and spectral efficiency optimisation, IRS-assisted MU-MISO
+- **Workflow:** Git (history rewriting, recovery)
 
 ### Contact
 
